@@ -1,22 +1,22 @@
 {
   "schema": 2,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "mandatory": false,
-  "notes": "- Native Spacebar play/pause pass-through to your DAW while editing inside DrawSwell (macOS & Windows).\n- Separate FADE IN and FADE OUT brush controls (0–1000 ms each) so you can shape asymmetric swells or sharp cuts with live stroke preview.\n- Full backward compatibility with all DrawSwell 1.0 projects and presets.",
+  "notes": "- Fixed a critical Reverse Reverb 100% CPU spike and audio dropout on Windows & macOS when CAPTURE is armed with upstream vocal plugins (Auto-Tune, EQ, compressor) or tempo automation.\n- Added span-local capture change tracking, stopped-transport prewarming, and a faster division-free Freeverb engine so Reverse swells start smoothly with near-zero CPU.\n- Includes all v1.1.0 features: native Spacebar DAW pass-through and separate FADE IN / FADE OUT brush controls.",
   "platforms": {
     "macos": {
-      "url": "https://github.com/Vox-Swell/drawswell-updates/releases/download/v1.1.0/DrawSwell-SwellAudio-1.1.0-macOS-universal.pkg",
-      "size": 11909212,
-      "sha256": "19a0bc1228f30a7cc912f1ece25bf1e1cb249c910af2cab2d1511cea1d5db205",
+      "url": "https://github.com/Vox-Swell/drawswell-updates/releases/download/v1.1.1/DrawSwell-SwellAudio-1.1.1-macOS-universal.pkg",
+      "size": 11911374,
+      "sha256": "5343a5d2962a2311818d38c6832ed058d21c7b470bf1aa37ac4b46f162d6b3fc",
       "architectures": [
         "arm64",
         "x86_64"
       ]
     },
     "windows": {
-      "url": "https://github.com/Vox-Swell/drawswell-updates/releases/download/v1.1.0/DrawSwell-SwellAudio-1.1.0-Windows-x64-Setup.exe",
-      "size": 5296608,
-      "sha256": "1fbe166ff0756d2047a33e268ab52218972a45f9c1ffb71ecb6c9fe4afd6220c",
+      "url": "https://github.com/Vox-Swell/drawswell-updates/releases/download/v1.1.1/DrawSwell-SwellAudio-1.1.1-Windows-x64-Setup.exe",
+      "size": 5298442,
+      "sha256": "5d61bce64893db1166651558ec71766ac67d96a4b0725b6a9bdefeeb6b13cb16",
       "architectures": [
         "x86_64"
       ]
