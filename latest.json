@@ -1,22 +1,22 @@
 {
   "schema": 2,
-  "version": "1.1.1",
+  "version": "1.2.0",
   "mandatory": false,
-  "notes": "- Fixed a critical Reverse Reverb 100% CPU spike and audio dropout on Windows & macOS when CAPTURE is armed with upstream vocal plugins (Auto-Tune, EQ, compressor) or tempo automation.\n- Added span-local capture change tracking, stopped-transport prewarming, and a faster division-free Freeverb engine so Reverse swells start smoothly with near-zero CPU.\n- Includes all v1.1.0 features: native Spacebar DAW pass-through and separate FADE IN / FADE OUT brush controls.",
+  "notes": "- Every stroke can have its own settings: click it, turn the knobs.\n- THROW: new WIDTH knob for PING PONG.\n- REVERSE: lower CPU peaks, smoother loops. WARP no longer breaks up.\n- Shortcuts work in your DAW: click DrawSwell, keep the mouse on it.\n- If an older version opens and saves a 1.2.0 project, the strokes lose their own settings.",
   "platforms": {
     "macos": {
-      "url": "https://github.com/Vox-Swell/drawswell-updates/releases/download/v1.1.1/DrawSwell-SwellAudio-1.1.1-macOS-universal.pkg",
-      "size": 11911374,
-      "sha256": "5343a5d2962a2311818d38c6832ed058d21c7b470bf1aa37ac4b46f162d6b3fc",
+      "url": "https://github.com/Vox-Swell/drawswell-updates/releases/download/v1.2.0/DrawSwell-SwellAudio-1.2.0-macOS-universal.pkg",
+      "size": 12094613,
+      "sha256": "ed4c42c0280d91f283c8bf8340a878ba452a534c22dcf667512d1d7c64702192",
       "architectures": [
         "arm64",
         "x86_64"
       ]
     },
     "windows": {
-      "url": "https://github.com/Vox-Swell/drawswell-updates/releases/download/v1.1.1/DrawSwell-SwellAudio-1.1.1-Windows-x64-Setup.exe",
-      "size": 5298442,
-      "sha256": "5d61bce64893db1166651558ec71766ac67d96a4b0725b6a9bdefeeb6b13cb16",
+      "url": "https://github.com/Vox-Swell/drawswell-updates/releases/download/v1.2.0/DrawSwell-SwellAudio-1.2.0-Windows-x64-Setup.exe",
+      "size": 5329319,
+      "sha256": "e53cd7fbe1680e59ba46cd7850a259f04857198de683aef047f5c610fce6bbf9",
       "architectures": [
         "x86_64"
       ]
